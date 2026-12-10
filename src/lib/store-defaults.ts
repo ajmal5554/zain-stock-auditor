@@ -7,6 +7,9 @@ export const DEFAULT_CATEGORIES = [
   "Shirts",
   "Kids Shirts",
   "Kids Kurtha",
+  "Kids Shorts",
+  "Bermuda",
+  "Kids Jeans",
   "T-Shirts & Polos",
   "Trousers & Chinos",
   "Jeans & Denims",
@@ -250,6 +253,35 @@ export const DEFAULT_CATEGORY_SIZE_SCALES: Record<
       default: true,
     },
   ],
+  "Kids Shorts": [
+    {
+      id: "kids_shorts_numeric",
+      name: "Kids Numeric (20 - 36)",
+      sizes: ["20", "22", "24", "26", "28", "30", "32", "34", "36"],
+      default: true,
+    },
+    {
+      id: "kids_shorts_small",
+      name: "Age / Small Numeric (1 - 14)",
+      sizes: ["1", "2", "3", "4", "5", "8", "10", "12", "14"],
+    },
+  ],
+  "Bermuda": [
+    {
+      id: "bermuda_std",
+      name: "Standard (S - XXL)",
+      sizes: ["S", "M", "L", "XL", "XXL"],
+      default: true,
+    },
+  ],
+  "Kids Jeans": [
+    {
+      id: "kids_jeans_numeric",
+      name: "Kids Numeric (18 - 36)",
+      sizes: ["18", "20", "22", "24", "26", "28", "30", "32", "34", "36"],
+      default: true,
+    },
+  ],
   "Shirts": [
     {
       id: "shirt_collar",
@@ -357,6 +389,22 @@ export const DEFAULT_CATEGORY_ATTRIBUTES: Record<
     fits: ["Regular Fit", "Comfort Fit"],
     fabrics: ["Cotton", "Satin", "Silk Blend", "Cotton Blend", "Pure Linen"],
     patterns: ["Plain", "Festive / Traditional", "Printed", "Embroidered"],
+  },
+  "Kids Shorts": {
+    subtypes: ["Regular Shorts", "Three Fourth"],
+    fits: ["Regular Fit", "Comfort Fit"],
+    fabrics: ["Cotton", "Denim", "Cotton Blend"],
+    patterns: ["Plain", "Printed", "Checks", "Stripes"],
+  },
+  "Bermuda": {
+    fits: ["Regular Fit", "Comfort Fit"],
+    fabrics: ["Cotton", "Cotton Blend", "Denim"],
+    patterns: ["Plain", "Printed", "Checks"],
+  },
+  "Kids Jeans": {
+    fits: ["Regular Fit", "Slim Fit", "Comfort Fit"],
+    fabrics: ["Denim", "Stretch Denim"],
+    patterns: ["Plain", "Faded / Whiskered"],
   },
   "Shirts": {
     collars: ["Regular Collar", "Mandarin / Chinese Collar", "Button-Down", "Cutaway Collar", "Cuban Collar", "Casual Spread"],
