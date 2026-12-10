@@ -6,6 +6,7 @@
 export const DEFAULT_CATEGORIES = [
   "Shirts",
   "Kids Shirts",
+  "Kids Kurtha",
   "T-Shirts & Polos",
   "Trousers & Chinos",
   "Jeans & Denims",
@@ -148,6 +149,10 @@ export const DEFAULT_BRAND_COLLECTIONS: Record<string, string[]> = {
     "Forum",
     "Swatheshi Starch",
     "Cotton Linen",
+    "Dubron",
+    "Harlo",
+    "Mangalyam",
+    "Quality Pearl",
   ],
   "Otto": [
     "Veda",
@@ -235,6 +240,14 @@ export const DEFAULT_CATEGORY_SIZE_SCALES: Record<
       id: "kids_shirt_age",
       name: "Age Group (1Y - 14Y)",
       sizes: ["1-2Y", "2-3Y", "3-4Y", "4-5Y", "5-6Y", "6-7Y", "7-8Y", "9-10Y", "11-12Y", "13-14Y"],
+    },
+  ],
+  "Kids Kurtha": [
+    {
+      id: "kids_kurtha_numeric",
+      name: "Kids Numeric (20 - 38)",
+      sizes: ["20", "22", "24", "26", "28", "30", "32", "34", "36", "38"],
+      default: true,
     },
   ],
   "Shirts": [
@@ -334,15 +347,23 @@ export const DEFAULT_CATEGORY_ATTRIBUTES: Record<
     pockets: ["Single Pocket", "No Pocket", "Double Pocket"],
     sleeves: ["Full Sleeve", "Half Sleeve", "Roll-up Sleeve"],
     fits: ["Regular Fit", "Slim Fit", "Comfort Fit"],
-    fabrics: ["Cotton", "Pure Linen", "Cotton Blend", "Lycra Stretch", "Satin Cotton"],
-    patterns: ["Plain", "Checks", "Printed", "Stripes", "Festive / Traditional"],
+    fabrics: ["Cotton", "Pure Linen", "Cotton Blend", "Lycra Stretch", "Satin Cotton", "Satin", "Rayon"],
+    patterns: ["Plain", "Checks", "Printed", "Stripes", "Chest Print", "Back Print", "Festive / Traditional"],
+  },
+  "Kids Kurtha": {
+    collars: ["Mandarin / Chinese Collar", "Regular Collar"],
+    pockets: ["Side Pocket", "Single Pocket", "No Pocket"],
+    sleeves: ["Full Sleeve", "Half Sleeve"],
+    fits: ["Regular Fit", "Comfort Fit"],
+    fabrics: ["Cotton", "Satin", "Silk Blend", "Cotton Blend", "Pure Linen"],
+    patterns: ["Plain", "Festive / Traditional", "Printed", "Embroidered"],
   },
   "Shirts": {
     collars: ["Regular Collar", "Mandarin / Chinese Collar", "Button-Down", "Cutaway Collar", "Cuban Collar", "Casual Spread"],
     pockets: ["Single Pocket", "No Pocket", "Double Pocket"],
     sleeves: ["Full Sleeve", "Half Sleeve", "Roll-up Sleeve"],
     fits: ["Regular Fit", "Slim Fit", "Tailored Fit", "Comfort Fit", "Relaxed Fit"],
-    fabrics: ["Cotton", "Pure Linen", "Cotton Blend", "Giza Cotton", "Oxford Cotton", "Lycra Stretch", "Satin Cotton"],
+    fabrics: ["Cotton", "Pure Linen", "Cotton Blend", "Giza Cotton", "Oxford Cotton", "Lycra Stretch", "Satin Cotton", "Rayon"],
     patterns: ["Plain", "Checks", "Stripes", "Printed", "Micro-Checks"],
   },
   "T-Shirts & Polos": {

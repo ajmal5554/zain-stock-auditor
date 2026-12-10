@@ -61,6 +61,8 @@ export const PATTERNS = [
   "Stripes",
   "Checks",
   "Prints",
+  "Chest Print",
+  "Back Print",
   "Self-Design",
   "Textured",
 ];
@@ -71,9 +73,12 @@ export const SLEEVES = ["Full Sleeve", "Half Sleeve", "Sleeveless"];
 /** Fabric options */
 export const FABRICS = [
   "Cotton",
+  "Cotton Blend",
   "Linen",
+  "Rayon",
   "Poly-Blend",
   "Silk Blend",
+  "Satin",
   "Denim",
   "Hosiery",
   "Lycra",
